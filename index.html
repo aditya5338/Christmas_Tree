@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Winter Solstice — 3D Christmas Tree</title>
+  <link rel="stylesheet" href="./styles/main.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./node_modules/three/build/three.module.js",
+        "three/addons/": "./node_modules/three/examples/jsm/",
+        "gsap": "./node_modules/gsap/index.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main id="app">
+    <div id="scene-container" aria-label="Interactive 3D Christmas tree animation"></div>
+
+    <div class="vignette" aria-hidden="true"></div>
+
+    <header class="hud-top">
+      <p class="eyebrow">A Winter Night</p>
+      <h1 class="title" id="scene-title">The Living Pine</h1>
+      <p class="subtitle" id="phase-caption">In the quiet dark, a single spark awakens</p>
+    </header>
+
+    <footer class="hud-bottom">
+      <p class="interaction-hint" id="interaction-hint">Drag to orbit &middot; Scroll to zoom</p>
+      <button type="button" id="replay-btn" class="replay-btn" aria-label="Replay Christmas tree animation">
+        <span class="replay-icon" aria-hidden="true">&#8635;</span>
+        <span class="replay-label">Replay Animation</span>
+      </button>
+    </footer>
+  </main>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
